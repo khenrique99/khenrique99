@@ -93,11 +93,11 @@ Especialista em **Laravel**, com atuação full stack nos ecossistemas PHP, Java
 
 <!-- Esta lista é preenchida automaticamente pelo workflow update-commits.yml -->
 <!--START_COMMITS-->
-- [`fdb441f`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/fdb441f69f332bc0aa2c9a87f05fc78399dad280) chore(release): v0.3.2 — **khenrique99/ETS2---Trailer-Control**
-- [`f715a27`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/f715a27b56f7e5d6cbd14d05b00b4a0214ea6f8f) chore(release): bump version to 0.3.2 — **khenrique99/ETS2---Trailer-Control**
-- [`57c571b`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/57c571b4a939ee092db81a12099451b4a3894b18) re(tools): add ghidra script to list reads of trailer chain fields — **khenrique99/ETS2---Trailer-Control**
-- [`1972e97`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/1972e979dd6c26a3ccf9da47499ac5145c3c7448) fix(memory): keep detached trailers out of hoses and camera length — **khenrique99/ETS2---Trailer-Control**
-- [`f59b535`](https://github.com/khenrique99/ETS2---Airbrake-Audio/commit/f59b5351e60bfebd70552bfaee763d572dc8afbb) chore(release): v2.1.0+ets2.1.62 — **khenrique99/ETS2---Airbrake-Audio**
+- [`f09d08b`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/f09d08bcfcc8f8170181573c2af8c01fdc0f084f) chore(release): v0.3.0-beta+ets2.1.62 — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`a92eb30`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/a92eb309229f93d12c064460231788e605e31443) chore: normalizar finais de linha dos scripts .ps1 — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`d1bd8c2`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/d1bd8c208ffab9ba91c53ffe9a6b3924418d821f) docs(ui): reforçar que os packs não são replicados e que o mod gerado é de uso pessoal — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`02197d0`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/02197d09f647d6d16e71170b90e30ad2974531d0) docs: fluxo com o pack do usuário, repositório público e guia do site atualizado — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`0169d99`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/0169d9960a930b0f870d4ab399c280e9a2210769) feat(ui): o usuário informa o .scs do pack do caminhão — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
 <!--END_COMMITS-->
 
 ### Contribuições
