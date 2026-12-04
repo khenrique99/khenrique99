@@ -93,11 +93,11 @@ Especialista em **Laravel**, com atuação full stack nos ecossistemas PHP, Java
 
 <!-- Esta lista é preenchida automaticamente pelo workflow update-commits.yml -->
 <!--START_COMMITS-->
-- [`f09d08b`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/f09d08bcfcc8f8170181573c2af8c01fdc0f084f) chore(release): v0.3.0-beta+ets2.1.62 — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
-- [`a92eb30`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/a92eb309229f93d12c064460231788e605e31443) chore: normalizar finais de linha dos scripts .ps1 — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
-- [`d1bd8c2`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/d1bd8c208ffab9ba91c53ffe9a6b3924418d821f) docs(ui): reforçar que os packs não são replicados e que o mod gerado é de uso pessoal — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
-- [`02197d0`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/02197d09f647d6d16e71170b90e30ad2974531d0) docs: fluxo com o pack do usuário, repositório público e guia do site atualizado — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
-- [`0169d99`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/0169d9960a930b0f870d4ab399c280e9a2210769) feat(ui): o usuário informa o .scs do pack do caminhão — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`508dd5f`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/508dd5f5a90ee8963a054424b37eb17ac70a4817) chore(release): v1.0.0+ets2.1.62 — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`a73db95`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/a73db95cadb1fd122ac9a3deee857708d7c04adf) docs(release): notas da 1.0.0, changelog e valores de referência do site — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`b8ff068`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/b8ff068e7e1aad7aba65c9d378988ab079496999) build(core): subir o package_version do mod para 1.0 — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`54ed059`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/54ed0599cd498be3f31440515f4e2c3d4456c3b1) docs: registrar os interiores do fh5 e o roteiro de teste das cabines — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`d41f090`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/d41f0906d95a6f8f75a160ea2fe0742bf32921c2) feat(model): cobrir os seis interiores do pack do fh5 — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
 <!--END_COMMITS-->
 
 ### Contribuições
