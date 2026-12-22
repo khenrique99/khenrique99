@@ -93,11 +93,11 @@ Especialista em **Laravel**, com atuação full stack nos ecossistemas PHP, Java
 
 <!-- Esta lista é preenchida automaticamente pelo workflow update-commits.yml -->
 <!--START_COMMITS-->
-- [`ced21fa`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/ced21fac5d9abbab53da5c4a9b8c72e27f94b4c6) chore(release): v1.1.0+ets2.1.62.x — **khenrique99/ETS2---Trailer-Control**
-- [`4e248b0`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/4e248b01f6bd6f52aa5c59cc3c714c278a29b69e) chore(release): prepare 1.1.0 — **khenrique99/ETS2---Trailer-Control**
-- [`d7caf73`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/d7caf7367a85978840c94e7aa428d2450fdaa61a) feat(status): draw truck, grain trailers and dolly in the app panel — **khenrique99/ETS2---Trailer-Control**
-- [`f95a66a`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/f95a66a9409df073612d6b7badc5537e104230d4) chore: merge dev into main — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
-- [`9671d2a`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/9671d2a41e5fb56f1e587d150c66ec70a9f3d9a6) docs(docs): apontar o README para os documentos no GitHub — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`36c80bf`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/36c80bfac4e9b20b8047c35ca3be99d96af36e2f) chore(release): v1.1.0+ets2.1.62.x — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`e0a3da2`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/e0a3da2a3ac14b47880bfb2a2ff1cef4084334c4) chore(release): incluir trailer na promoção — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`6a5e22b`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/6a5e22b516d3d08fa9a3119d91a39bfd58787cf8) chore(release): preparar v1.1.0+ets2.1.62.x — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`a580e25`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/a580e25ce827bbb95da694581216a0e8719a44de) feat(core): suportar interiores Volvo FH3 e FH4 — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`169f43a`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/169f43a389d29437266123f6e70f7230ffc2577f) feat(ui): levar adesivo Scania ao painel e reduzir até 2 cm — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
 <!--END_COMMITS-->
 
 ### Contribuições
