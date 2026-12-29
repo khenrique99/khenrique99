@@ -93,11 +93,11 @@ Especialista em **Laravel**, com atuação full stack nos ecossistemas PHP, Java
 
 <!-- Esta lista é preenchida automaticamente pelo workflow update-commits.yml -->
 <!--START_COMMITS-->
-- [`e1c7549`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/e1c75492b65849d4eeeee65d1c47324def4a793c) chore(release): v1.1.1+ets2.1.62.x — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
-- [`b1336de`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/b1336de7d6d56ac64a7e0ed67a775fb212c92140) fix(ui): localizar interiores do ETS2 automaticamente — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
-- [`36c80bf`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/36c80bfac4e9b20b8047c35ca3be99d96af36e2f) chore(release): v1.1.0+ets2.1.62.x — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
-- [`e0a3da2`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/e0a3da2a3ac14b47880bfb2a2ff1cef4084334c4) chore(release): incluir trailer na promoção — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
-- [`6a5e22b`](https://github.com/khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard/commit/6a5e22b516d3d08fa9a3119d91a39bfd58787cf8) chore(release): preparar v1.1.0+ets2.1.62.x — **khenrique99/ETS2---Instragram-Decal-For-Truck-Dashboard**
+- [`d3f0633`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/d3f06338b2a5bacec4a52f6264b222ef8383e05d) chore(release): v1.0.2+ets2.1.62.x — **khenrique99/ETS2---Trailer-Sounds**
+- [`f0c087e`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/f0c087edcd4fc0b35fd186939835775ee7027550) chore(release): prepare 1.0.2 — **khenrique99/ETS2---Trailer-Sounds**
+- [`43c3030`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/43c303043c52f2ebb167380378d912181eee03ff) fix(overlay): keep the in-game panel working next to other overlays — **khenrique99/ETS2---Trailer-Sounds**
+- [`fe99129`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/fe99129655c66faa7b428e71039ac1bb2c53b1e1) chore: sync main into dev — **khenrique99/ETS2---Trailer-Sounds**
+- [`4fa9b64`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/4fa9b6400cd8414e8dcc94e013b7bc84918abe58) chore(release): v1.0.1+ets2.1.62.x — **khenrique99/ETS2---Trailer-Sounds**
 <!--END_COMMITS-->
 
 ### Contribuições
