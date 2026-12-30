@@ -93,11 +93,11 @@ Especialista em **Laravel**, com atuação full stack nos ecossistemas PHP, Java
 
 <!-- Esta lista é preenchida automaticamente pelo workflow update-commits.yml -->
 <!--START_COMMITS-->
-- [`d3f0633`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/d3f06338b2a5bacec4a52f6264b222ef8383e05d) chore(release): v1.0.2+ets2.1.62.x — **khenrique99/ETS2---Trailer-Sounds**
-- [`f0c087e`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/f0c087edcd4fc0b35fd186939835775ee7027550) chore(release): prepare 1.0.2 — **khenrique99/ETS2---Trailer-Sounds**
-- [`43c3030`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/43c303043c52f2ebb167380378d912181eee03ff) fix(overlay): keep the in-game panel working next to other overlays — **khenrique99/ETS2---Trailer-Sounds**
-- [`fe99129`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/fe99129655c66faa7b428e71039ac1bb2c53b1e1) chore: sync main into dev — **khenrique99/ETS2---Trailer-Sounds**
-- [`4fa9b64`](https://github.com/khenrique99/ETS2---Trailer-Sounds/commit/4fa9b6400cd8414e8dcc94e013b7bc84918abe58) chore(release): v1.0.1+ets2.1.62.x — **khenrique99/ETS2---Trailer-Sounds**
+- [`d06c8f0`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/d06c8f049fba9a908802fca78d70e85a5984ba70) chore(release): v1.2.0+ets2.1.62.x — **khenrique99/ETS2---Trailer-Control**
+- [`ae81c67`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/ae81c67ddd4caf5c947ec0a9d7a163e5e713faa4) docs(re): point to the in-game test of 1.62.4.2 — **khenrique99/ETS2---Trailer-Control**
+- [`7b33c56`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/7b33c562f4e65a480ecb9c9507192ab002931352) chore(release): prepare 1.2.0 — **khenrique99/ETS2---Trailer-Control**
+- [`e6172b2`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/e6172b225c1cac75890dafcb97be204bbae5fac3) docs: describe the panel, 1.62.4.2 support and the in-game test — **khenrique99/ETS2---Trailer-Control**
+- [`73b0a8c`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/73b0a8c59dc716820923eef71a66671a7a2960f1) fix(memory): guard the game against crashes caused by a loose trailer — **khenrique99/ETS2---Trailer-Control**
 <!--END_COMMITS-->
 
 ### Contribuições
