@@ -93,11 +93,11 @@ Especialista em **Laravel**, com atuação full stack nos ecossistemas PHP, Java
 
 <!-- Esta lista é preenchida automaticamente pelo workflow update-commits.yml -->
 <!--START_COMMITS-->
-- [`d06c8f0`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/d06c8f049fba9a908802fca78d70e85a5984ba70) chore(release): v1.2.0+ets2.1.62.x — **khenrique99/ETS2---Trailer-Control**
-- [`ae81c67`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/ae81c67ddd4caf5c947ec0a9d7a163e5e713faa4) docs(re): point to the in-game test of 1.62.4.2 — **khenrique99/ETS2---Trailer-Control**
-- [`7b33c56`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/7b33c562f4e65a480ecb9c9507192ab002931352) chore(release): prepare 1.2.0 — **khenrique99/ETS2---Trailer-Control**
-- [`e6172b2`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/e6172b225c1cac75890dafcb97be204bbae5fac3) docs: describe the panel, 1.62.4.2 support and the in-game test — **khenrique99/ETS2---Trailer-Control**
-- [`73b0a8c`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/73b0a8c59dc716820923eef71a66671a7a2960f1) fix(memory): guard the game against crashes caused by a loose trailer — **khenrique99/ETS2---Trailer-Control**
+- [`6c073b2`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/6c073b2b160df15959c5a31625592703dd2f0e0a) chore(release): v1.2.1+ets2.1.62.x — **khenrique99/ETS2---Trailer-Control**
+- [`aa5bbf4`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/aa5bbf40fb67ec86c015a96accb8ae38f2b81758) docs(re): fix the sentence about what was checked in game — **khenrique99/ETS2---Trailer-Control**
+- [`97a61a9`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/97a61a9a70cd7bb16e40489beef9bf9557ce8c50) docs: update the roadmap and source layout for 1.2.1 — **khenrique99/ETS2---Trailer-Control**
+- [`fb9bc1f`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/fb9bc1fbc48db720fc4b10bc25faec73c113ff39) chore(release): prepare 1.2.1 — **khenrique99/ETS2---Trailer-Control**
+- [`7f7e2f9`](https://github.com/khenrique99/ETS2---Trailer-Control/commit/7f7e2f9f9e906eaf1df9ec32d414d8b1a59e2a11) fix(memory): couple loose trailers again when the game teleports — **khenrique99/ETS2---Trailer-Control**
 <!--END_COMMITS-->
 
 ### Contribuições
